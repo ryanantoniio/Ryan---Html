@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>Palpite</title>
+</head>
+<body>
+    <header>
+        <h1>Missao Oscar</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="indicados.html">Categorias</a></li>
+                <li><a href="analise.html">Dados tecnicos</a></li>
+                <li><a href="bolao.html">Palpite</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <h2>Formulário de Palpites</h2>
+    <form>
+        <fieldset>
+            <legend>Dados do Usuario</legend>
+            <p>Nome: <input type="text" required></p>
+            <p>E-mail: <input type="email" required></p>
+            <p>Cidade: <input list="cidades">
+                <datalist id="cidades">
+                    <option value="Recife"></option>
+                    <option value="Maceió"></option>
+                    <option value="Rio de Janeiro"></option>
+                    <option value="São Paulo"></option>
+                </datalist>
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>Suas Apostas</legend>
+            <p>Data que assistiu: <input type="date"></p>
+            <p>Categoria forte: 
+                <select>
+                    <option>Melhor Filme</option>
+                    <option>Melhor Diretor</option>
+                </select>
+            </p>
+            <p>Ator favorito: 
+                <input type="radio" name="ator" value="wagner"> Wagner Moura
+                <input type="radio" name="ator" value="outro"> Outro
+            </p>
+            <p>Confiança na vitória (0 a 100): <input type="range"></p>
+            <p>Justificativa:<br> <textarea rows="3" cols="30"></textarea></p>
+        </fieldset>
+        <p><button type="submit">Enviar Palpite</button></p>
+    </form>
+
+    <hr>
+
+    <footer>
+        <p>&copy; Direitos Autorais 2026</p>
+        <p>Cerimônia: <time>15 de março de 2026</time></p>
+        <address>email: <a href="contato@oscar2026.com">contato@oscar2026.com</a></address>
+    </footer>
+</body>
+</html>
+
